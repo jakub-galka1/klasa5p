@@ -1,0 +1,19 @@
+/*.galeria{*/
+/*  display: flex;*/
+/*  gap: 10px;*/
+/*  flex-wrap: wrap;*/
+/*}*/
+/*.obraz{*/
+/*  margin: 5px;*/
+/*  border-radius: 10px;*/
+/*}*/
+
+ul{
+  list-style-type: none;
+  display: flex;
+}
+
+ul > li{
+  margin-right: 10px;
+  flex-wrap: wrap;
+}

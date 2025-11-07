@@ -1,0 +1,10 @@
+.kartka{
+    background-color: burlywood;
+    border-radius: 10px;
+    box-shadow: grey 2px 3px;
+    width: 500px;
+    height: 200px;
+    display: block;
+    margin: 0 auto;
+
+}

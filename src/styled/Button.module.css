@@ -1,0 +1,13 @@
+.primary{
+    background-color: blue;
+    color: white;
+    display: block;
+    margin: 0 auto;
+}
+
+.secondary{
+    background-color: grey;
+    color: white;
+    display: block;
+    margin: 0 auto;
+}

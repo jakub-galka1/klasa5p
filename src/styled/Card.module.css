@@ -1,0 +1,22 @@
+.ha2{
+    color: darkslateblue;
+    margin: 10px;
+    text-shadow: aquamarine 3px 3px;
+    text-align: right;
+}
+
+.paragraf{
+    color: crimson;
+    margin: 20px;
+    text-align: center;
+
+}
+
+.baton {
+    background-color: darkorange;
+    padding: 20px;
+    margin: 10px;
+    text-align: center;
+    display: block;
+    margin: 0 auto;
+}
